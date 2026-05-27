@@ -1,0 +1,23 @@
+[
+  {
+    "company_input": "Secret Recipe",
+    "expected_company_name": "Secret Recipe Cakes & Cafe Sdn Bhd",
+    "expected_sections": ["executive_summary", "company_overview", "financial_analysis"],
+    "expected_min_confidence": 0.5,
+    "notes": "Well-known Malaysian F&B chain, should have good data coverage"
+  },
+  {
+    "company_input": "Petronas",
+    "expected_company_name": "Petroliam Nasional Berhad",
+    "expected_sections": ["executive_summary", "company_overview", "financial_analysis", "competitive_landscape"],
+    "expected_min_confidence": 0.7,
+    "notes": "Major listed company, high data availability expected"
+  },
+  {
+    "company_input": "Truman Healthcare",
+    "expected_company_name": "Truman Healthcare",
+    "expected_sections": ["executive_summary", "company_overview"],
+    "expected_min_confidence": 0.3,
+    "notes": "Smaller company, lower data availability"
+  }
+]

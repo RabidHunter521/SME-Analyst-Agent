@@ -1,0 +1,25 @@
+# Environment — never commit real API keys
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Storage — generated files and cache
+storage/reports/
+storage/cache.json
+storage/usage_log.jsonl
+storage/chroma_db/
+
+# IDE
+.vscode/
+.idea/
+
+# Tests
+.pytest_cache/
